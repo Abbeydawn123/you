@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>YOU.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>YOU.</h1>
+    <p class="tagline">Not a brand. Your brand.</p>
+  </header>
+
+  <section class="hero">
+    <h2>Stop wearing someone else’s identity.</h2>
+    <p>Create your own.</p>
+    <button onclick="startFlow()">START</button>
+  </section>
+
+  <section id="flow" class="hidden">
+
+    <div class="step" id="step1">
+      <h2>Who are you?</h2>
+      <input type="text" id="nameInput" placeholder="Your initials / name">
+      <button onclick="nextStep(2)">Next</button>
+    </div>
+
+    <div class="step hidden" id="step2">
+      <h2>How do you express it?</h2>
+      <button onclick="selectStyle('minimal')">Minimal</button>
+      <button onclick="selectStyle('funky')">Funky</button>
+      <button onclick="selectStyle('bold')">Bold</button>
+    </div>
+
+    <div class="step hidden" id="step3">
+      <h2>This is YOU.</h2>
+      <div id="previewBox"></div>
+      <p class="subtext">Your identity. Your brand.</p>
+      <button onclick="resetFlow()">Start Again</button>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>YOU. © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
